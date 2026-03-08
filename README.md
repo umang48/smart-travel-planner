@@ -157,7 +157,16 @@ Integrates with Nominatim (OpenStreetMap's geocoding service) to:
 - Budget tracking and expense management
 - Print-friendly itinerary view
 
-## 📝 License
+## �‍💻 Developer
+
+This project was developed by **Umang Prajapati**.
+
+- **Website**: [https://phptutorialpoints.in/](https://phptutorialpoints.in/)
+- **GitHub Repository**: [https://github.com/umang48/smart-travel-planner](https://github.com/umang48/smart-travel-planner)
+
+Feel free to reach out for questions or collaborations!
+
+## �📝 License
 
 MIT License - feel free to use this project for learning or commercial purposes.
 
